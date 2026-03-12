@@ -58,14 +58,11 @@ export const RepositoryContributionsCard = ({
                   key={id}
                   className="flex items-center justify-between gap-2"
                 >
-                  <a
-                    href={url}
-                    target="_blank"
-                    className="truncate"
-                    title={title}
-                  >
-                    {title}
-                  </a>
+                  <div className="tooltip text-left min-w-0" data-tip={title}>
+                    <a href={url} target="_blank" className="block truncate">
+                      {title}
+                    </a>
+                  </div>
                   <span
                     className={`h-fit rounded p-1 ${
                       state === "MERGED"
