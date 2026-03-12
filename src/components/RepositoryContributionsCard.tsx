@@ -58,12 +58,8 @@ export const RepositoryContributionsCard = ({
                   key={id}
                   className="flex items-center justify-between gap-2"
                 >
-                  <div className="tooltip text-left truncate" data-tip={title}>
-                    <a
-                      href={url}
-                      target="_blank"
-                      className="truncate"
-                    >
+                  <div className="tooltip text-left min-w-0" data-tip={title}>
+                    <a href={url} target="_blank" className="block truncate">
                       {title}
                     </a>
                   </div>
